@@ -1,0 +1,60 @@
+Today, I’ll walk through an analysis of global video game sales.
+The objective of this analysis is to understand where revenue comes from, how sales are distributed, and what that means for business strategy.
+
+
+To begin, let’s look at where revenue is coming from geographically.
+
+This chart shows total game sales by region.
+North America is the largest market, followed by Europe.
+Together, North America and Europe account for roughly three-quarters of total global sales, while Japan and other regions contribute significantly less.
+This tells us that overall business performance is heavily influenced by results in North America and Europe.
+
+However, understanding total revenue by region is only part of the story.
+To understand how that revenue is generated, we need to look at the distribution of sales at the individual game level.
+
+Here, each point represents a single game’s global sales.
+What we see is that most games sell very few copies, clustering near zero, while a small number of titles achieve extremely high sales.
+This creates a strong right-skewed distribution, indicating that success is not evenly shared across games.
+
+
+Because the distribution is so skewed, common summary statistics like the average can be misleading.
+This brings us to the comparison between average and median sales.
+
+The average game sells about 0.54 million copies, but the median game sells only about 0.17 million copies.
+This large gap exists because a few blockbuster titles pull the average upward.
+As a result, the average does not reflect a typical game’s performance.
+In this market, the median provides a more realistic benchmark.
+
+If a small number of games are pulling up the average, the next logical question is:
+How much of total revenue is actually driven by top-performing titles?
+That’s what the next chart answers.
+
+This Pareto chart ranks games from highest to lowest sales.
+The bars represent individual game sales, and the line shows cumulative revenue.
+The dashed line marks 80% of total revenue.
+We can see that revenue accumulates very quickly at the top.
+In this dataset, the top 26% of games generate 80% of total revenue, confirming that this is a strongly hit-driven market.
+
+
+Given that revenue is both skewed and highly concentrated, the key question becomes:
+What should we do differently as a result of these findings?
+
+There are three main strategic implications.
+First, resources should be focused on identifying and scaling high-potential titles rather than treating all games equally.
+Second, performance benchmarks should rely more on median values instead of averages.
+And third, launches and marketing efforts should prioritize North America and Europe, where they have the greatest impact on global revenue.
+
+To close, I’ll summarize the key takeaways from this analysis.
+
+Overall, game sales are highly concentrated, with a small number of hit titles driving most revenue.
+The top 26% of games account for 80% of total sales, confirming a hit-driven market.
+Average sales overstate typical performance, while median sales better reflect reality.
+Finally, North America and Europe dominate global revenue and should remain the primary focus for strategic decisions.
+
+(Only If Referenced)
+The appendix provides supporting detail by showing individual game sales across regions, reinforcing the skewness and presence of regional outliers discussed earlier.
+
+Final Closing Line
+In short, this is not a volume business — it’s a hits business.
+
+
